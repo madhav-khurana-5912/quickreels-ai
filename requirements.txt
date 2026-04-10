@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+moviepy
+ffmpeg-python
+yt-dlp
+faster-whisper
+openai
+requests
+imageio-ffmpeg
+numpy
+python-dotenv
